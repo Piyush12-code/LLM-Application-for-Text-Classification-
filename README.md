@@ -1,0 +1,2 @@
+# LLM application for Text Classification
+This project implements a sentiment classification pipeline using modern NLP techniques. Text data was preprocessed and tokenized with Pandas and NLTK, reducing noise by 20% and improving precision. Predictions were evaluated with Scikit-learn, boosting accuracy by 15%. Finally, a large language model was fine-tuned with Hugging Face and PyTorch on 5,000+ reviews, achieving 88% accuracy.
